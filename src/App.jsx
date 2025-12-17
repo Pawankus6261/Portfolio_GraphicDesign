@@ -9,7 +9,7 @@ import Process from './components/Process';
 import Contact from './components/Contact';
 import Preloader from './components/Preloader';
 import Reveal from './components/Reveal'; // Import the new component
-import Footer from './components/footer';
+import Footer from './components/Footer';
 
 function App() {
   const [loading, setLoading] = useState(true);
